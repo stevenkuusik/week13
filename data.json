@@ -1,0 +1,51 @@
+{
+  "name": "Steven Kuusik",
+  "location": "Tallinn",
+  "phone": "📞 56993559",
+  "email": "✉️ kuusiksteven@gmail.com",
+  "address": "📍 Siidisaba tn 7, Tallinn",
+  "licenses": "B, A1",
+  "stars": 5,
+  "languages": [
+    "Eesti — emakeel",
+    "Inglise — heal tasemel"
+  ],
+  "skills": [
+    "Mastercam — keskmine",
+    "MS Word, Excel — keskmine",
+    "Solid Edge — keskmine"
+  ],
+  "hobbies": [
+    "Klassikaline jõutõstmine"
+  ],
+  "education": [
+    "Tallinna Tehnikakõrgkool — 2023",
+    "Hiiumaa Gümnaasium — 2020–2022",
+    "Palade põhikool — 2017–2019",
+    "Käina kool — 2010–2016"
+  ],
+  "experience": [
+    "WÜRTH AS — Laotööline (2024)<br>Komplekteerimine, pakkendamine",
+    "Tariston AS — Teetööline (2021)<br>Teedeehitus"
+  ],
+  "extra": [
+    "<b>Tugevad küljed:</b> Õpihimu, kohusetundlikkus, kannatlikkus, meeldib meeskonnatöö",
+    "<b>Nõrgad küljed:</b> Vähe kogemust paljude pinkidega (koolis ainult Haasi freespingid ja treipingid)",
+    "<b>Ajateenistus:</b> Läbitud 2022–2023",
+    "<b>Praktikale võimalik astuda:</b> 9.06.2025 – 7.07.2025"
+  ],
+  "carousel": [
+    "image 1.png",
+    "image 2.png"
+  ],
+  "social": {
+    "instagram": {
+      "link": "https://instagram.com",
+      "icon": "Instagram Button.png"
+    },
+    "facebook": {
+      "link": "https://facebook.com",
+      "icon": "Facebooki ikoon.png"
+    }
+  }
+}
